@@ -1,5 +1,9 @@
 # StateSync Studio
 
+[![CI](https://github.com/Oaklaan/StateSync-/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Oaklaan/StateSync-/actions/workflows/ci.yml)
+
+![StateSync Studio banner](public/banner.png)
+
 **SNH-WD-01 · StateSync Web: Websites That Resume Themselves**
 
 A dashboard builder whose *complete working state*, not just saved data, is reconstructed on any device: where you were, what you'd selected, unsaved edits, scratch calculations, workflow stage, role, and even a half-finished publish wizard.
