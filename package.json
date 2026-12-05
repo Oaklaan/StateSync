@@ -1,0 +1,15 @@
+{
+  "name": "statesync-studio",
+  "version": "1.0.0",
+  "description": "StateSync Web: a dashboard builder whose full working state resumes on any device",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/sync.test.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  }
+}
