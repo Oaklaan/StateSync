@@ -1,8 +1,14 @@
 # StateSync Studio
 
-[![CI](https://github.com/Oaklaan/StateSync-/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Oaklaan/StateSync-/actions/workflows/ci.yml)
+<p align="center">
+  <img src="public/banner.png" alt="StateSync Studio banner">
+</p>
 
-![StateSync Studio banner](public/banner.png)
+<p align="center">
+  <a href="https://github.com/Oaklaan/StateSync-/actions/workflows/ci.yml">
+    <img src="https://github.com/Oaklaan/StateSync-/actions/workflows/ci.yml/badge.svg?branch=main" alt="CI">
+  </a>
+</p>
 
 **SNH-WD-01 · StateSync Web: Websites That Resume Themselves**
 
