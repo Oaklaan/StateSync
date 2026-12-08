@@ -1,6 +1,6 @@
 # Contributing to StateSync Studio
  
-Thanks for helping out. This guide covers setup, how the code is organised, and what we expect from a change. For design background read [architecture.md](architecture.md) first.
+Thanks for helping out. This guide covers setup, how the code is organised, and what we expect from a change. For design background read [architecture.md](ARCHITECTURE.md) first.
  
 ## Quick start
  
